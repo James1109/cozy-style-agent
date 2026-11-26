@@ -1,0 +1,17 @@
+{
+  "poster": {
+    "name": "直式海報",
+    "aspect_ratio": "3:4",
+    "prompt_template": "Cozy literary aesthetic vertical poster illustration in warm cream (#F6F1E7), sage green (#7C9482), muted terracotta (#C97A5B), and soft espresso brown (#5C493E) tones. Gentle hand-drawn ink and watercolor textures on warm textured paper. Theme: {topic}. Feature an open book, ceramic coffee mug, dried botanicals, and generous clean negative space at the top for poster typography. Calm and inviting atmosphere, no garbled text."
+  },
+  "card": {
+    "name": "學習圖卡",
+    "aspect_ratio": "1:1",
+    "prompt_template": "Cozy literary aesthetic square study card layout in warm cream (#F6F1E7), sage green (#7C9482), muted terracotta (#C97A5B), and soft espresso brown (#5C493E) tones. Gentle hand-drawn ink and watercolor textures on warm paper. Theme: {topic}. Neatly arranged open notebook, fountain pen, small potted leaf, and calm structured light-cream visual blocks with plenty of clean space for study notes."
+  },
+  "cover": {
+    "name": "橫式封面",
+    "aspect_ratio": "16:9",
+    "prompt_template": "Cozy literary aesthetic wide horizontal cover illustration in warm cream (#F6F1E7), sage green (#7C9482), muted terracotta (#C97A5B), and soft espresso brown (#5C493E) tones. Gentle hand-drawn ink and watercolor textures on warm textured paper. Theme: {topic}. Sunlit window corner with stacked books, warm ceramic cup, gentle botanical stems on the left, and clean open cream space on the right for a title."
+  }
+}
